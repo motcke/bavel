@@ -1,0 +1,25 @@
+unix_time,process,focused_us,focused,textpattern_us,textpattern,selection_us,selection,selection_text_us,selection_text,caret_line_us,caret_line,uia_pid,first_query,clipboard_copy_us,clipboard
+1796192996,Notepad.exe,14349,ok,75,ok,327,ranges=1,485,len=4,298,len=28,26924,true,9591,len=4
+1796192996,Notepad.exe,1885,ok,59,ok,80,ranges=1,46,len=0,227,len=28,26924,false,305757,no change
+1796192997,Notepad.exe,2541,ok,81,ok,91,ranges=1,86,len=4,220,len=28,26924,false,11613,len=4
+1796192997,Notepad.exe,2054,ok,51,ok,74,ranges=1,45,len=0,239,len=28,26924,false,304669,no change
+1796192998,Notepad.exe,1652,ok,70,ok,68,ranges=1,60,len=4,209,len=28,26924,false,9564,len=4
+1796192999,Notepad.exe,1755,ok,66,ok,83,ranges=1,45,len=0,233,len=28,26924,false,304575,no change
+1796193002,chrome.exe,14051,ok,361,ok,289,ranges=1,360,len=4,1108,len=28,27944,true,9886,len=4
+1796193002,chrome.exe,2114,ok,97,ok,125,ranges=1,104,len=0,774,len=28,27944,false,304611,no change
+1796193003,chrome.exe,1950,ok,76,ok,95,ranges=1,73,len=4,343,len=28,27944,false,11235,len=4
+1796193003,chrome.exe,2264,ok,91,ok,106,ranges=1,85,len=0,382,len=28,27944,false,306472,no change
+1796193004,chrome.exe,1698,ok,72,ok,90,ranges=1,69,len=4,319,len=28,27944,false,12140,len=4
+1796193005,chrome.exe,1338,ok,76,ok,84,ranges=1,65,len=0,324,len=28,27944,false,303666,no change
+1796193009,WINWORD.EXE,32588,ok,982,ok,2510,ranges=1,1462,len=0,1114,len=28,25996,true,315456,no change
+1796193010,WINWORD.EXE,2414,ok,95,ok,144,ranges=1,104,len=0,453,len=28,25996,false,305515,no change
+1796193011,WINWORD.EXE,2045,ok,98,ok,157,ranges=1,118,len=0,460,len=28,25996,false,304736,no change
+1796193012,WINWORD.EXE,4365,ok,113,ok,147,ranges=1,106,len=0,463,len=28,25996,false,314795,no change
+1796193012,WINWORD.EXE,4209,ok,109,ok,151,ranges=1,133,len=0,500,len=28,25996,false,316568,no change
+1796193013,WINWORD.EXE,3689,ok,102,ok,145,ranges=1,105,len=0,478,len=28,25996,false,305311,no change
+1796193028,Code.exe,6477,ok,182,none,0,,0,,0,,19264,true,38119,len=4
+1796193028,Code.exe,2601,ok,260,ok,263,ranges=1,222,len=0,955,len=1,19264,false,11082,len=30
+1796193029,Code.exe,1560,ok,76,ok,70,ranges=1,59,len=0,218,len=1,19264,false,11644,len=4
+1796193029,Code.exe,2786,ok,75,ok,73,ranges=1,60,len=0,216,len=1,19264,false,10226,len=30
+1796193030,Code.exe,2261,ok,95,ok,68,ranges=1,46,len=0,211,len=1,19264,false,12184,len=4
+1796193030,Code.exe,2091,ok,55,ok,62,ranges=1,46,len=0,266,len=1,19264,false,12128,len=30

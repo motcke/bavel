@@ -1,0 +1,25 @@
+[package]
+name = "bavel-sim"
+description = "Desktop simulation tests for Bavel: drives real windows, presses the hotkey, checks the result"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+bavel-core = { workspace = true }
+bavel-win = { workspace = true }
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "=0.61.3"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_DataExchange",
+    "Win32_System_LibraryLoader",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+]

@@ -1,0 +1,54 @@
+name: Release
+
+# A version tag builds bavel.exe and the installer and attaches both to the
+# GitHub release of that tag, creating the release if it does not exist yet.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Check the tag matches Cargo.toml
+        id: version
+        shell: pwsh
+        run: |
+          $v = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          if ("v$v" -ne "${{ github.ref_name }}") {
+            throw "Tag ${{ github.ref_name }} does not match version $v in Cargo.toml"
+          }
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - run: cargo build --release -p bavel
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) {
+            choco install innosetup -y --no-progress
+          }
+
+      - name: Build the installer
+        shell: pwsh
+        run: |
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=${{ steps.version.outputs.version }}" installer\bavel.iss
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Attach to the release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "${{ github.ref_name }}"
+          gh release view $tag *> $null
+          if ($LASTEXITCODE) {
+            gh release create $tag --title "Bavel $tag" --notes "Download Bavel-Setup-${{ steps.version.outputs.version }}.exe and run it."
+          }
+          gh release upload $tag "target\installer\Bavel-Setup-${{ steps.version.outputs.version }}.exe" target\release\bavel.exe --clobber

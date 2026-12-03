@@ -1,0 +1,11 @@
+/target/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Local review notes
+.markup/

@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = ["crates/bavel-core", "crates/bavel-win", "crates/bavel", "crates/bavel-sim"]
+default-members = ["crates/bavel-core", "crates/bavel-win", "crates/bavel"]
+
+[workspace.package]
+version = "1.1.1"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/motcke/bavel"
+
+
+[workspace.dependencies]
+bavel-core = { path = "crates/bavel-core" }
+bavel-win = { path = "crates/bavel-win" }
+log = "0.4"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+proptest = "1"
+
+[profile.release]
+panic = "abort"
+lto = true
+opt-level = "s"
+codegen-units = 1
+strip = true

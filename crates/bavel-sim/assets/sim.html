@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Bavel Sim</title>
+<style>body{font:16px Segoe UI,sans-serif;margin:20px} textarea,input,div{display:block;margin:8px 0;width:600px}</style>
+<textarea id="ta" rows="5"></textarea>
+<input id="in">
+<input id="pw" type="password">
+<div id="ce" contenteditable="true" style="border:1px solid #888;min-height:2em"></div>
+<script>
+function go(){ var id = location.hash.slice(1) || 'ta'; var el = document.getElementById(id); if (el) el.focus(); }
+window.addEventListener('hashchange', go); window.addEventListener('load', go);
+</script>

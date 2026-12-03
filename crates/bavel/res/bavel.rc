@@ -1,0 +1,33 @@
+#include <winver.h>
+
+// Icons are built by docs/tools/make-icons.py. ID 1 comes first, so it is
+// the exe icon; 2 and 3 are the tray icons when disabled and with a warning.
+1 ICON "bavel.ico"
+2 ICON "bavel-off.ico"
+3 ICON "bavel-warn.ico"
+1 24 "bavel.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,1,1,0
+PRODUCTVERSION 1,1,1,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Bavel"
+      VALUE "FileDescription", "Bavel: fix text typed in the wrong keyboard layout"
+      VALUE "FileVersion", "1.1.1"
+      VALUE "InternalName", "bavel"
+      VALUE "OriginalFilename", "bavel.exe"
+      VALUE "ProductName", "Bavel"
+      VALUE "ProductVersion", "1.1.1"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END

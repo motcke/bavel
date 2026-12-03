@@ -1,0 +1,3 @@
+unix_time,process,focused_us,focused,textpattern_us,textpattern,selection_us,selection,selection_text_us,selection_text,caret_line_us,caret_line,uia_pid,first_query,clipboard_copy_us,clipboard
+1796193930,bavel-sim.exe,25533,ok,492,ok,689,ranges=1,811,len=4,3893,len=13,15456,true,14826,len=4
+1796193930,bavel-sim.exe,25937,ok,480,ok,401,ranges=1,318,len=4,1553,len=9,15456,false,12328,len=4

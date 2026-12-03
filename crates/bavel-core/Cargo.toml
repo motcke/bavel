@@ -1,0 +1,12 @@
+[package]
+name = "bavel-core"
+description = "Bavel conversion engine: no Win32, runs anywhere"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest = { workspace = true }
